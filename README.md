@@ -19,3 +19,7 @@ You paste in the day's launches. The prompt sorts them by relevance to your audi
 ## What's inside
 
 - `prompts/daily-triage.md`: the prompt
+
+## Use it as a Claude skill
+
+`skills/product-hunt-daily-triage/SKILL.md` packages this workflow so you can add it to Claude as a skill.
